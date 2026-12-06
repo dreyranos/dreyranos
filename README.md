@@ -255,6 +255,37 @@ timeline
 
 <br/>
 
+## 🏅 Certificações & Badges — Cisco / Credly
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,50:71717a,100:09090b&height=2" width="100%" alt="" />
+
+16 badges verificados na Credly — [ver perfil na Credly](https://www.credly.com/users/andrey-ramos.a74a88bb)
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/1336ad98-5ecd-4cfd-b211-5a648159c92b"><img src="https://images.credly.com/size/340x340/images/dc2d1946-7275-47a8-8f98-acc1da4fd73d/image.png" width="120" alt="C++ Advanced — Cisco, 06/12/2026" /></a>
+<a href="https://www.credly.com/badges/727b1613-414a-474a-8617-aa42f4425cbc"><img src="https://images.credly.com/images/27f35aa0-bbd7-47c9-b7cb-a1b2b2f7d0e4/image.png" width="120" alt="C++ Essentials 1 — Cisco, 06/12/2026" /></a>
+<a href="https://www.credly.com/badges/6819f906-1d5e-40cf-bf88-b58bce493e58"><img src="https://images.credly.com/images/0a59b39d-3c2f-4a7a-81b3-d1b5b2efb2ec/image.png" width="120" alt="C++ Essentials 2 — Cisco, 06/12/2026" /></a>
+<a href="https://www.credly.com/badges/b5416364-6723-4326-83c2-4924ca553e8d"><img src="https://images.credly.com/images/8eae4cc6-8b2c-4b5b-9c9a-8c1d94cb0cb6/image.png" width="120" alt="CSS Essentials — Cisco, 06/12/2026" /></a>
+<a href="https://www.credly.com/badges/2ed1a967-fdab-41a4-acef-fe80b1ba8df2"><img src="https://images.credly.com/images/1fdfeaeb-e61c-4450-bdfe-a07bd4e715df/image.png" width="120" alt="Data Analytics Essentials — Cisco, 06/12/2026" /></a>
+<a href="https://www.credly.com/badges/9783829c-8e58-462a-88e7-bc38dd404e8f"><img src="https://images.credly.com/images/5ba48a47-11b2-452f-a641-5184ba2f6a67/blob" width="120" alt="Find Insights with AI — Cisco, 06/12/2026" /></a>
+<a href="https://www.credly.com/badges/4d445093-105c-4439-80a4-c54cf50421cb"><img src="https://images.credly.com/images/94cbdf0d-3e44-44b2-b213-866fe22aa7d5/blob" width="120" alt="Hardware and Upgrade Support — Cisco, 06/12/2026" /></a>
+<a href="https://www.credly.com/badges/590ec0a3-91b6-4647-b2a0-8739a1bb113e"><img src="https://images.credly.com/images/b1c17d0c-e76b-45fc-9b28-87b01ae1caf3/blob" width="120" alt="HTML Essentials — Cisco, 06/12/2026" /></a>
+<a href="https://www.credly.com/badges/b008fb3c-2da3-4e6d-bf2f-d3556a885e12"><img src="https://images.credly.com/images/e2d12302-10f9-40d4-8ff1-066a7008b61d/blob" width="120" alt="Introduction to Modern AI — Cisco, 04/12/2026" /></a>
+<a href="https://www.credly.com/badges/c75af181-7d2f-4ef0-9c2e-a2242f0fbf1c"><img src="https://images.credly.com/images/b93bf373-3da6-4ada-9879-a0c39d6a11f8/image.png" width="120" alt="JavaScript Essentials 1 — Cisco, 06/12/2026" /></a>
+<a href="https://www.credly.com/badges/196ad248-0dfa-40b5-b771-9c4495601102"><img src="https://images.credly.com/images/e090c1e1-dbd4-40f8-bbb3-93cc07884d7f/image.png" width="120" alt="JavaScript Essentials 2 — Cisco, 06/12/2026" /></a>
+<a href="https://www.credly.com/badges/3e6a096d-b323-4263-aaa7-524e2df6463e"><img src="https://images.credly.com/images/51526f76-711b-4caf-b04d-27f89512b112/NetworkDefense_v1_091721.png" width="120" alt="Network Defense — Cisco, 06/12/2026" /></a>
+<a href="https://www.credly.com/badges/f0af4e51-736e-4636-a1e5-755a25ba576a"><img src="https://images.credly.com/images/70cc28ef-542c-4ce2-8bad-e8d95daf5138/blob" width="120" alt="Operating Systems Support — Cisco, 06/12/2026" /></a>
+<a href="https://www.credly.com/badges/e58f73dd-8d08-4956-863d-823316c45f93"><img src="https://images.credly.com/size/340x340/images/68c0b94d-f6ac-40b1-a0e0-921439eb092e/image.png" width="120" alt="Python Essentials 1 — Cisco, 04/12/2026" /></a>
+<a href="https://www.credly.com/badges/6ba7398f-8e9e-4393-9515-42242dfb9ffb"><img src="https://images.credly.com/images/3f802526-7274-4230-91ab-f6d1a35340e6/image.png" width="120" alt="Python Essentials 2 — Cisco, 04/12/2026" /></a>
+<a href="https://www.credly.com/badges/a3b487c0-c8ed-434b-8042-e8264b90f4f1"><img src="https://images.credly.com/images/a42c5fcd-6617-429c-b4a9-8805310e0b10/blob" width="120" alt="Security and Connectivity Support — Cisco, 06/12/2026" /></a>
+
+</div>
+
+> Clique em um badge para verificar na Credly.
+
+<br/>
+
 ## 📊 Atividade no GitHub
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:09090b,50:71717a,100:09090b&height=2" width="100%" alt="" />
